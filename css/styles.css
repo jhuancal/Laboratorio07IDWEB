@@ -25,3 +25,11 @@ p {
     padding: 30px;
     border-radius: 15px;
 }
+
+.otraClase1 {
+    border-radius: 15px;
+}
+
+.otraClase2 {
+    box-shadow: 5px 5px 10px gray;
+}

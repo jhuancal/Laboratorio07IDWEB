@@ -4,7 +4,7 @@ h1 {
 
 .titulo {
     color: red;
-    align-items: center;
+    text-align: center;
     font-size: 24px;
 }
 
@@ -12,3 +12,9 @@ p {
     font-style: italic;
 }
 
+.divAmarillo {
+    background-color: yellow;
+    border: 2px solid blue;
+    padding: 10px;
+    margin: 15px;
+}
